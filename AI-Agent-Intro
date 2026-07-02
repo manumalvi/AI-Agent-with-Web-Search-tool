@@ -1,0 +1,34 @@
+AI-Agent 
+
+
+AI-Agent Are : 
+1. Goal driven - You tell the agent what you want , Not how to do it. 
+2. Aontext-Aware - Maintain momory across steps to inform future action . 
+3. Autonomous Planning - Agent breaks down the problem and sequences tasks on its own. 
+4. Adaptive - Rethink plan when things change (eg: API fail, No data)
+5. Tool- using : Agant call APIs, calculators, search tools etc . 
+
+ReAct - ReAct is a design pattern used in AI Agent that stands for Resoning + Acting . 
+It Allows LLM to interleave internal reasoning ( Thought) with external actions (Like tool use) in a structured, multi-step process. 
+
+IN nutshell Architecture of ReAct 
+      In a loop Thougt-> Action-> Observation ( The answer which tool return is observation).  keep on going until we get the Final Answer. 
+
+      Synergizing Reasoning and Acting in Language Models.  Paper Presented. 2022
+
+====================================
+Agent and Agent Executor : ReAct implimentation 
+
+Loop Thought--> Action --> Observation will be running in loop and Agent executor is taking the Responsibility to do this.
+
+Step 1 - Agent Executor send the query ( What is the capital of france? ) to Agent , and also send the Thought trace (sequence of action) firstly it will be enpty {}. 
+Step 2 - Agent will Thought on query and thought traces, and thought abot the tool whcih needs to be used and agent will give that (Action and Action Input) to Agent execuotr. 
+Step 3 - Tool will give result to Agent Executor (paris) , Agent execute will send thought trace to Agent. 
+
+
+
+
+
+
+
+

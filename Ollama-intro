@@ -1,0 +1,60 @@
+OLLAMA  - Ollama is a tool that lets you run large language model (LLM) on your own computer. 
+Ollama makes it easy to download , run and manage Open Source Models (AI models)  locally using very simple command on your local PC. 
+
+Ollama should be installed in your local system and ollama model should be downloaded in your system.
+
+Pain points to run open source model : 
+Storage
+Optimization
+Compatibility 
+Weight, Basiss and architecture 
+
+This all pain point handle by Ollama. 
+
+Benificts Ollama : 
+      Privacy and Data control, your data never leave your PC
+      Low latency and offline acess , Net connection not needed 
+      Cost predectability and potential saving , no need to pay any thing 
+      No vendor lock in 
+      Run, mange models with simple commands 
+            Eg: ollama pull llama2 --> download locally the models. 
+                ollama rm llama2  --> remove model 
+                ollama list --> see installed models   This will show all the models which are in storage 
+                ollama ls
+                ollama run <llama3.2:1b>               This will show all the models which are now moded to memory RAM . and ready to use.
+                /show
+                /show system 
+                /show paramenters                     It will show what parameters model will have like thinking , tools, complition ( chat)
+                /set parameter 
+
+======================================================
+Model File - You can make a llm model as per your need and the specific way you want output : 
+Eg: Take a general purpose model and tell what kind of output you are expecting in Modelfile and create your model with that Modelfile. 
+
+go into that dir where you have that Model file 
+
+ollama create sentiment:latest -f Modelfile
+ 
+now you can use this new model (sentiment:latest) by 
+ollama run sentiment:latest "this is a nice mobile but its expensive"
+
+=======================================================
+
+Ollama create local server to get the request and response and has port number 11434   https://localhost:11434/api/    for all end points. 
+
+Ollama is also calling the APIs in the backend / Intenrally. 
+
+Ollama works on the RestAPI and all the commands cli we use with olama are just wrappers for APIs. 
+
+======================================================
+
+Ollama cloud - Models more number of paramentes like 1 billion , 2 billion etc The more greater the more good quality. 
+
+ollama is not stopping to get these big parameters to be down,oaded on your local machie , but its your machine laptop HW limitation it cant handle that big model. 
+
+Ollama cloud - Its a cloud based platform that let you run Large LLM (Eg: 100 B parameter) without needing powerful local hardware. Instead of runing on your own machine. the model run on powerful data center hardware manged by ollama. 
+
+You cant run all ollama in ollama cloud , only cloud capabilities models can be run in ollama cloud.
+
+you can loggin to ollama cloud and then run ollama cloud models. 
+
